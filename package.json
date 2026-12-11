@@ -1,0 +1,30 @@
+{
+  "name": "pi-models-refresh",
+  "version": "1.0.0",
+  "description": "Pi extension: discover every provider's models from its live /models endpoint, merge with curated metadata, and save refreshes back to models.json",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "models",
+    "providers"
+  ],
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/models-refresh.ts"
+    ]
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types test/run.mjs"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}
